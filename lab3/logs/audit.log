@@ -1,0 +1,9 @@
+2026-11-05 17:09 Login Success (role=admin)
+2026-11-05 17:09 CSRF Blocked (invalid state)
+2026-11-05 17:10 Token Expired
+2026-11-05 17:10 Access Token Refreshed
+2026-11-05 17:10 Logout (tokens deleted and revoked)
+2026-11-05 17:13 Login Success (role=user)
+2026-11-05 17:13 Access Denied (role=user, permission=calendar:read)
+2026-11-05 17:13 Token Revoked
+2026-11-05 17:13 Logout (tokens deleted)

@@ -1,0 +1,16 @@
+test_authorization_request (__main__.Flow) ... ok
+test_denied_consent_logged (__main__.Flow) ... ok
+test_expired_access_token_refreshed (__main__.Flow) ... ok
+test_failed_revocation_is_logged (__main__.Flow) ... ok
+test_forged_state_rejected (__main__.Flow) ... ok
+test_logout_requires_csrf_and_removes_tokens (__main__.Flow) ... ok
+test_rbac_admin_reads_calendar (__main__.Flow) ... ok
+test_rbac_user_has_no_calendar (__main__.Flow) ... ok
+test_refresh_token_lives_six_hours (__main__.Flow) ... ok
+test_six_hour_limit_ends_session (__main__.Flow) ... ok
+test_tokens_encrypted_on_disk (__main__.Flow) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.040s
+
+OK
