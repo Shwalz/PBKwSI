@@ -7,3 +7,22 @@
 2026-11-05 17:13 Access Denied (role=user, permission=calendar:read)
 2026-11-05 17:13 Token Revoked
 2026-11-05 17:13 Logout (tokens deleted)
+2026-11-19 16:57 Login Success (role=admin)
+2026-11-19 16:57 Token Revoked
+2026-11-19 16:57 Logout (tokens deleted)
+2026-11-19 16:58 Login Success (role=admin)
+2026-11-19 16:58 Token Revoked
+2026-11-19 16:58 Logout (tokens deleted)
+2026-11-19 16:59 Login Success (role=admin)
+2026-11-19 17:00 Token Revoked
+2026-11-19 17:00 Logout (tokens deleted)
+2026-11-19 17:01 Login Success (role=admin)
+2026-11-19 17:01 Token Expired
+2026-11-19 17:01 Access Token Refreshed
+2026-11-19 17:01 CSRF Blocked (invalid state)
+2026-11-19 17:02 Token Revoked
+2026-11-19 17:02 Logout (tokens deleted)
+2026-11-19 17:03 Login Success (role=user)
+2026-11-19 17:03 Access Denied (role=user, permission=calendar:read)
+2026-11-19 17:03 Token Revoked
+2026-11-19 17:03 Logout (tokens deleted)

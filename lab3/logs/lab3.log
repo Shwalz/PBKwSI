@@ -11,6 +11,6 @@ test_six_hour_limit_ends_session (__main__.Flow) ... ok
 test_tokens_encrypted_on_disk (__main__.Flow) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.040s
+Ran 11 tests in 0.030s
 
 OK
