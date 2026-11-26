@@ -1,0 +1,42 @@
+Trudność: 5
+Blok pierwotny: 00000c046a48c82f0724a4ce54f04075e31534ad3410c4238dd35e0db3b287b8
+Wydobywanie bloku 1...
+Blok został wydobyty: 00000ac5662a495934914ac05a2868b8f12a48fa62bfbd13acc374df02eb251a
+Wydobywanie bloku 2...
+Blok został wydobyty: 0000032ec29cad6855f54a5c959ef239c2d5dbf425ddffb7fe8a178c8f0c5ce7
+Wydobywanie bloku 3...
+Blok został wydobyty: 000009d34be0421470ffd5452b84aa3f9f3895a2c63c178112c8dc02ca656eb2
+
+Łańcuch poprawny: true
+
+Łańcuch bloków:
+[
+  {
+    "hash": "00000c046a48c82f0724a4ce54f04075e31534ad3410c4238dd35e0db3b287b8",
+    "previousHash": "0",
+    "data": "Blok pierwotny",
+    "timeStamp": 0,
+    "nonce": 504916
+  },
+  {
+    "hash": "00000ac5662a495934914ac05a2868b8f12a48fa62bfbd13acc374df02eb251a",
+    "previousHash": "00000c046a48c82f0724a4ce54f04075e31534ad3410c4238dd35e0db3b287b8",
+    "data": "Alice -> Bob: 5",
+    "timeStamp": 1795682674012,
+    "nonce": 108091
+  },
+  {
+    "hash": "0000032ec29cad6855f54a5c959ef239c2d5dbf425ddffb7fe8a178c8f0c5ce7",
+    "previousHash": "00000ac5662a495934914ac05a2868b8f12a48fa62bfbd13acc374df02eb251a",
+    "data": "Bob -> Carol: 2",
+    "timeStamp": 1795682674096,
+    "nonce": 160959
+  },
+  {
+    "hash": "000009d34be0421470ffd5452b84aa3f9f3895a2c63c178112c8dc02ca656eb2",
+    "previousHash": "0000032ec29cad6855f54a5c959ef239c2d5dbf425ddffb7fe8a178c8f0c5ce7",
+    "data": "Carol -> Alice: 1",
+    "timeStamp": 1795682674209,
+    "nonce": 530479
+  }
+]

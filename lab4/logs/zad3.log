@@ -1,0 +1,131 @@
+Symulacja sieci: 3 węzły, trudność 4
+Runda  1: Górnik B wydobył blok 0000cd45711de050...
+  Górnik A: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  2: Górnik B wydobył blok 0000e358adc3a4df...
+  Górnik A: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  3: Górnik A wydobył blok 00006b11929f26a6...
+  Górnik B: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  4: Górnik A wydobył blok 0000d1cb76593eb1...
+  Górnik B: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  5: Górnik B wydobył blok 00005c16363ae76c...
+  Górnik A: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  6: Górnik C wydobył blok 0000dad0e17f0507...
+  Górnik A: zweryfikowany, dodany
+  Górnik B: zweryfikowany, dodany
+Runda  7: Górnik A wydobył blok 0000abfbdffb87cb...
+  Górnik B: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  8: Górnik A wydobył blok 00004fe76bd59aad...
+  Górnik B: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda  9: Górnik B wydobył blok 0000701105e8658d...
+  Górnik A: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+Runda 10: Górnik C wydobył blok 000063642043a022...
+  Górnik A: zweryfikowany, dodany
+  Górnik B: zweryfikowany, dodany
+Runda 11: Górnik C wydobył blok 000007f5c5e29f87...
+  Górnik A: zweryfikowany, dodany
+  Górnik B: zweryfikowany, dodany
+Runda 12: Górnik B wydobył blok 000010cd292daa24...
+  Górnik A: zweryfikowany, dodany
+  Górnik C: zweryfikowany, dodany
+
+Górnik A: wydobyte bloki: 4, długość łańcucha: 13, łańcuch poprawny: true, ostatni hash: 000010cd292daa24...
+Górnik B: wydobyte bloki: 5, długość łańcucha: 13, łańcuch poprawny: true, ostatni hash: 000010cd292daa24...
+Górnik C: wydobyte bloki: 3, długość łańcucha: 13, łańcuch poprawny: true, ostatni hash: 000010cd292daa24...
+
+Górnik C rozsyła sfałszowany blok (dane zmienione po wydobyciu):
+  Górnik A: odrzucony
+  Górnik B: odrzucony
+Górnik C rozsyła blok bez wymaganej trudności:
+  Górnik A: odrzucony
+  Górnik B: odrzucony
+
+Atak 51%: prawdopodobieństwo, że łańcuch atakującego wyprzedzi łańcuch uczciwy
+(Monte Carlo, 100000 prób; z = liczba potwierdzeń, na które czeka odbiorca)
+scenariusz                            z    symulacja         wzór
+Faza 1: A=40% vs B+C=60%              1       58.34%       58.67%
+Faza 1: A=40% vs B+C=60%              3       48.31%       48.30%
+Faza 1: A=40% vs B+C=60%              6       38.17%       38.14%
+Faza 2: A=55% vs B+C=45%              1      100.00%      100.00%
+Faza 2: A=55% vs B+C=45%              3      100.00%      100.00%
+Faza 2: A=55% vs B+C=45%              6      100.00%      100.00%
+B=35% vs reszta                       1       43.20%       43.35%
+B=35% vs reszta                       3       30.55%       30.75%
+B=35% vs reszta                       6       19.93%       19.92%
+C=25% vs reszta                       1       20.82%       20.83%
+C=25% vs reszta                       3        9.33%        9.41%
+C=25% vs reszta                       6        3.23%        3.24%
+C=20% vs reszta                       1       13.05%       13.00%
+C=20% vs reszta                       3        4.07%        4.17%
+C=20% vs reszta                       6        0.88%        0.88%
+
+Podwójne wydawanie, Faza 1: A=40%, B=35%, C=25%, sklep czeka na 3 potwierdzenia
+Sieć uczciwa: blok 3 z transakcją "A -> Sklep: 10 BTC"
+Górnik A: prywatny blok 3 z transakcją "A -> A (drugi portfel): 10 BTC"
+Runda  1: Górnik A | długość łańcucha publicznego:  4, prywatnego A:  5 | potwierdzenia płatności: 1
+Runda  2: Górnik A | długość łańcucha publicznego:  4, prywatnego A:  6 | potwierdzenia płatności: 1
+Runda  3: Górnik C | długość łańcucha publicznego:  5, prywatnego A:  6 | potwierdzenia płatności: 2
+Runda  4: Górnik A | długość łańcucha publicznego:  5, prywatnego A:  7 | potwierdzenia płatności: 2
+Runda  5: Górnik C | długość łańcucha publicznego:  6, prywatnego A:  7 | potwierdzenia płatności: 3
+A publikuje dłuższy łańcuch prywatny:
+  Górnik B: łańcuch zweryfikowany i przyjęty (reguła najdłuższego łańcucha)
+  Górnik C: łańcuch zweryfikowany i przyjęty (reguła najdłuższego łańcucha)
+Transakcja "A -> Sklep: 10 BTC" w łańcuchu sieci: NIE MA (towar wydany, zapłata cofnięta)
+
+Podwójne wydawanie, Faza 2: A=55%, B=25%, C=20%, sklep czeka na 3 potwierdzenia
+Sieć uczciwa: blok 3 z transakcją "A -> Sklep: 10 BTC"
+Górnik A: prywatny blok 3 z transakcją "A -> A (drugi portfel): 10 BTC"
+Runda  1: Górnik A | długość łańcucha publicznego:  4, prywatnego A:  5 | potwierdzenia płatności: 1
+Runda  2: Górnik C | długość łańcucha publicznego:  5, prywatnego A:  5 | potwierdzenia płatności: 2
+Runda  3: Górnik C | długość łańcucha publicznego:  6, prywatnego A:  5 | potwierdzenia płatności: 3
+Runda  4: Górnik C | długość łańcucha publicznego:  7, prywatnego A:  5 | potwierdzenia płatności: 4
+Runda  5: Górnik A | długość łańcucha publicznego:  7, prywatnego A:  6 | potwierdzenia płatności: 4
+Runda  6: Górnik A | długość łańcucha publicznego:  7, prywatnego A:  7 | potwierdzenia płatności: 4
+Runda  7: Górnik B | długość łańcucha publicznego:  8, prywatnego A:  7 | potwierdzenia płatności: 5
+Runda  8: Górnik C | długość łańcucha publicznego:  9, prywatnego A:  7 | potwierdzenia płatności: 6
+Runda  9: Górnik A | długość łańcucha publicznego:  9, prywatnego A:  8 | potwierdzenia płatności: 6
+Runda 10: Górnik B | długość łańcucha publicznego: 10, prywatnego A:  8 | potwierdzenia płatności: 7
+Runda 11: Górnik C | długość łańcucha publicznego: 11, prywatnego A:  8 | potwierdzenia płatności: 8
+Runda 12: Górnik A | długość łańcucha publicznego: 11, prywatnego A:  9 | potwierdzenia płatności: 8
+Runda 13: Górnik A | długość łańcucha publicznego: 11, prywatnego A: 10 | potwierdzenia płatności: 8
+Runda 14: Górnik A | długość łańcucha publicznego: 11, prywatnego A: 11 | potwierdzenia płatności: 8
+Runda 15: Górnik C | długość łańcucha publicznego: 12, prywatnego A: 11 | potwierdzenia płatności: 9
+Runda 16: Górnik B | długość łańcucha publicznego: 13, prywatnego A: 11 | potwierdzenia płatności: 10
+Runda 17: Górnik A | długość łańcucha publicznego: 13, prywatnego A: 12 | potwierdzenia płatności: 10
+Runda 18: Górnik A | długość łańcucha publicznego: 13, prywatnego A: 13 | potwierdzenia płatności: 10
+Runda 19: Górnik B | długość łańcucha publicznego: 14, prywatnego A: 13 | potwierdzenia płatności: 11
+Runda 20: Górnik C | długość łańcucha publicznego: 15, prywatnego A: 13 | potwierdzenia płatności: 12
+Runda 21: Górnik A | długość łańcucha publicznego: 15, prywatnego A: 14 | potwierdzenia płatności: 12
+Runda 22: Górnik A | długość łańcucha publicznego: 15, prywatnego A: 15 | potwierdzenia płatności: 12
+Runda 23: Górnik C | długość łańcucha publicznego: 16, prywatnego A: 15 | potwierdzenia płatności: 13
+Runda 24: Górnik A | długość łańcucha publicznego: 16, prywatnego A: 16 | potwierdzenia płatności: 13
+Runda 25: Górnik B | długość łańcucha publicznego: 17, prywatnego A: 16 | potwierdzenia płatności: 14
+Runda 26: Górnik B | długość łańcucha publicznego: 18, prywatnego A: 16 | potwierdzenia płatności: 15
+Runda 27: Górnik A | długość łańcucha publicznego: 18, prywatnego A: 17 | potwierdzenia płatności: 15
+Runda 28: Górnik C | długość łańcucha publicznego: 19, prywatnego A: 17 | potwierdzenia płatności: 16
+Runda 29: Górnik B | długość łańcucha publicznego: 20, prywatnego A: 17 | potwierdzenia płatności: 17
+Runda 30: Górnik B | długość łańcucha publicznego: 21, prywatnego A: 17 | potwierdzenia płatności: 18
+Runda 31: Górnik A | długość łańcucha publicznego: 21, prywatnego A: 18 | potwierdzenia płatności: 18
+Runda 32: Górnik A | długość łańcucha publicznego: 21, prywatnego A: 19 | potwierdzenia płatności: 18
+Runda 33: Górnik A | długość łańcucha publicznego: 21, prywatnego A: 20 | potwierdzenia płatności: 18
+Runda 34: Górnik C | długość łańcucha publicznego: 22, prywatnego A: 20 | potwierdzenia płatności: 19
+Runda 35: Górnik A | długość łańcucha publicznego: 22, prywatnego A: 21 | potwierdzenia płatności: 19
+Runda 36: Górnik B | długość łańcucha publicznego: 23, prywatnego A: 21 | potwierdzenia płatności: 20
+Runda 37: Górnik A | długość łańcucha publicznego: 23, prywatnego A: 22 | potwierdzenia płatności: 20
+Runda 38: Górnik A | długość łańcucha publicznego: 23, prywatnego A: 23 | potwierdzenia płatności: 20
+Runda 39: Górnik A | długość łańcucha publicznego: 23, prywatnego A: 24 | potwierdzenia płatności: 20
+A publikuje dłuższy łańcuch prywatny:
+  Górnik B: łańcuch zweryfikowany i przyjęty (reguła najdłuższego łańcucha)
+  Górnik C: łańcuch zweryfikowany i przyjęty (reguła najdłuższego łańcucha)
+Transakcja "A -> Sklep: 10 BTC" w łańcuchu sieci: NIE MA (towar wydany, zapłata cofnięta)
+
+Seria 200 ataków z prawdziwym wydobywaniem bloków (A z mniejszością mocy rezygnuje przy stracie 6 bloków):
+  A=40%: udane ataki 99/200 (49.5%)
+  A=55%: udane ataki 200/200 (100.0%)

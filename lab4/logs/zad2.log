@@ -1,0 +1,40 @@
+1. Łańcuch po wydobyciu pięciu bloków (trudność 4)
+  0  nonce=26891    hash=000087d5acdb5187...  prev=0...  dane=Blok pierwotny
+  1  nonce=34162    hash=0000689acc9b54a0...  prev=000087d5acdb5187...  dane=Alice -> Bob: 10
+  2  nonce=53597    hash=00006868a6ae0e1a...  prev=0000689acc9b54a0...  dane=Bob -> Carol: 4
+  3  nonce=46171    hash=00001d25d96a16b6...  prev=00006868a6ae0e1a...  dane=Carol -> Dave: 3
+  4  nonce=23007    hash=00000873a613dd02...  prev=00001d25d96a16b6...  dane=Dave -> Alice: 1
+Weryfikacja: łańcuch poprawny
+
+2. Zmiana danych w bloku 1: "Alice -> Bob: 10" -> "Alice -> Bob: 1000"
+  0  nonce=26891    hash=000087d5acdb5187...  prev=0...  dane=Blok pierwotny
+  1  nonce=34162    hash=0000689acc9b54a0...  prev=000087d5acdb5187...  dane=Alice -> Bob: 1000
+  2  nonce=53597    hash=00006868a6ae0e1a...  prev=0000689acc9b54a0...  dane=Bob -> Carol: 4
+  3  nonce=46171    hash=00001d25d96a16b6...  prev=00006868a6ae0e1a...  dane=Carol -> Dave: 3
+  4  nonce=23007    hash=00000873a613dd02...  prev=00001d25d96a16b6...  dane=Dave -> Alice: 1
+Weryfikacja: łańcuch NIEPOPRAWNY
+  blok 1: niepoprawny hash
+
+3. Ponowne wydobycie zmienionego bloku 1
+  0  nonce=26891    hash=000087d5acdb5187...  prev=0...  dane=Blok pierwotny
+  1  nonce=329055   hash=000051c289407c6a...  prev=000087d5acdb5187...  dane=Alice -> Bob: 1000
+  2  nonce=53597    hash=00006868a6ae0e1a...  prev=0000689acc9b54a0...  dane=Bob -> Carol: 4
+  3  nonce=46171    hash=00001d25d96a16b6...  prev=00006868a6ae0e1a...  dane=Carol -> Dave: 3
+  4  nonce=23007    hash=00000873a613dd02...  prev=00001d25d96a16b6...  dane=Dave -> Alice: 1
+Weryfikacja: łańcuch NIEPOPRAWNY
+  blok 2: previousHash nie zgadza się z poprzednim blokiem
+
+4. Przebudowa bloków 2-4
+  0  nonce=26891    hash=000087d5acdb5187...  prev=0...  dane=Blok pierwotny
+  1  nonce=329055   hash=000051c289407c6a...  prev=000087d5acdb5187...  dane=Alice -> Bob: 1000
+  2  nonce=26383    hash=00004fbc6840f47b...  prev=000051c289407c6a...  dane=Bob -> Carol: 4
+  3  nonce=16678    hash=000010029f8f73b6...  prev=00004fbc6840f47b...  dane=Carol -> Dave: 3
+  4  nonce=17142    hash=000046c5d36f4948...  prev=000010029f8f73b6...  dane=Dave -> Alice: 1
+Weryfikacja: łańcuch poprawny
+Czas przebudowy trzech bloków: 42.0 ms
+
+5. Zmiana nonce w bloku 3 i previousHash w bloku 4
+Weryfikacja: łańcuch NIEPOPRAWNY
+  blok 3: niepoprawny hash
+  blok 4: niepoprawny hash
+  blok 4: previousHash nie zgadza się z poprzednim blokiem
